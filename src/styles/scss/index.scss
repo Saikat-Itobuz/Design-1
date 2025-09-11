@@ -1,3 +1,7 @@
+$btn-color : #f9995d;
+$primary : #2947a9;
+$w : #eee;
+
 * {
   box-sizing: border-box;
   padding: 0;
@@ -7,6 +11,11 @@ body {
   font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
     "Lucida Sans", Arial, sans-serif;
   background-color: white;
+  
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal; 
+
   nav {
     padding: 5px 25px 5px 25px;
     background-color: #001aff2b;
@@ -160,44 +169,122 @@ body {
         }
       }
     }
-    .experiences {
-      .experience-image {
-        margin: 28px 18px 28px 18px;
-        background-image: url("../../assests/images/experience.png~");
-        background-repeat: no-repeat; /* Prevent the image from repeating */
-        background-size: contain;
-        background-position: center;
-        height: 200px;
-        border-radius: 2px;
-      }
-      .experience-container {
-        padding: 18px;
-        color: #2947a9;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 24px;
-
-        h2 {
-          font-size: 30px;
-          text-align: center;
+    section.experience {
+    display: flex;
+    width: 90%;
+    padding : 10%   ;
+    div.left {
+      position: relative;
+      margin: auto;
+      background-color: orange;
+      width: 40%;
+      div.card {
+        box-shadow: 1px 4px 4px #0000002b;
+        padding: 3%;
+        background-color: white;
+        width: 40%;
+        position: absolute;
+        h4 {
+          font-weight: 700;
+          font-size: 3rem;
         }
         p {
-          color: black;
-          text-align: center;
+          color: #667299;
+          border-left: 4px solid $btn-color;
+          padding-left: 2%;
+          margin-left: 5%;
         }
-        button {
-          padding: 8px 15px 8px 15px;
-          width: fit-content;
-          color: white;
-          background-color: #2947a9;
-          outline: none;
-          border: none;
-          border-radius: 2px;
+      }
+      div.card:first-child {
+        align-self: flex-end;
+        right: -20%;
+        top: -10rem;
+        z-index: 10;
+        img {
+          position: absolute;
+          width: 70px;
+          left: 85%;
+          top: -30%;
+        }
+      }
+      div.card:nth-child(2) {
+        align-self: center;
+        position: absolute;
+        right: 0;
+        top: -5rem;
+        z-index: 5;
+        img {
+          position: absolute;
+          width: 70px;
+          right: 85%;
+          top: -40%;
+        }
+      }
+      div.card:nth-child(3) {
+        align-self: center;
+        position: absolute;
+        right: -20%;
+        top: 1rem;
+        z-index: 10;
+        img {
+          position: absolute;
+          width: 70px;
+          left: 85%;
+          top: -30%;
+        }
+      }
+
+      div.card:nth-child(4) {
+        align-self: center;
+        position: absolute;
+        right: 0;
+        top: 5rem;
+        z-index: 5;
+        img {
+          position: absolute;
+          width: 70px;
+          left: 85%;
+          top: 60%;
         }
       }
     }
+    div.right {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    margin: 5% auto;
+    justify-content: center;
+    h3 {
+      color: $primary;
+      font-weight: 700;
+      font-size: 2rem;
+    }
+    p {
+      color: #525b7a;
+      margin: 6% 0;
+    }
+    button {
+      background-color: $primary;
+      color: $w;
+      width: 50%;
+      padding: 3% 5%;
+      border: none;
+      outline: none;
+    }
+  }
+    }
     .consultation {
+      background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),url("/src/assests/images/kitchen.jpg");
+      /* unsplash:MP0bgaS_d1c */
+
+    //   position: absolute;
+    //   left: 0px;
+    //   right: 0px;
+    //   top: 0px;
+    //   bottom: 0px;
+
+    //   background: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(.jpg);
+
       background-color: rgb(64, 61, 61);
       height: fit-content;
       padding: 28px 18px 28px 18px;
