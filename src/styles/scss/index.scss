@@ -55,9 +55,10 @@ body {
   main {
     .hero {
       background-image: url("../../assests/images/hero-bg.jpg");
-      background-repeat: no-repeat; /* Prevent the image from repeating */
+      background-repeat: no-repeat; 
       background-size: cover;
-      height: 200px; /* Set a height for the div to be visible */
+      // object-fit: cover;
+      height: 200px; 
       width: 100%;
       display: flex;
       .heading {
@@ -101,26 +102,62 @@ body {
       }
     }
     .about {
+
+        max-width: 1200px;
+        // height: auto;
+        margin: 74px 122px 102px 114px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        overflow: hidden; 
       .hero2 {
-        margin: 28px 18px 28px 18px;
-        background-image: url("../../assests/images/jeff_pic.jpg");
-        background-repeat: no-repeat; /* Prevent the image from repeating */
-        background-size: cover;
-        height: 200px;
-        border-radius: 2px;
+        img{
+        // margin: 28px 18px 28px 18px;
+        // background-image: url("../../assests/images/jeff_pic.jpg");
+        // background-repeat: no-repeat; 
+        // background-size: cover;
+        // height: 200px;
+        // width: 45%;
+        // border-radius: 2px;
+        // object-fit: cover;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 65%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+        }
       }
       .about-container {
-        border-radius: 2px;
+        // border-radius: 2px;
         margin: 18px 18px 28px 18px;
+        // display: flex;
+        // flex-direction: column;
+        gap: 12px;
+        // background-color: #2947a9;
+        // padding: 15px;
+        // color: white;
+        width: 250px; 
+        // margin: auto;
+        // margin-bottom: 15px;    
+        position: relative;
+        z-index: 2;
+        background: #2947A9;
+        padding: 60px 50px;
+        color: white;
+        margin-left: auto;
+        margin-right: 0;
+        height: fit-content;
+        transform: scale(0.9);
+        width: 45%;
         display: flex;
         flex-direction: column;
-        gap: 12px;
-        background-color: #2947a9;
-        padding: 15px;
-        color: white;
-        width: 250px;
-        margin: auto;
-        margin-bottom: 15px;
+        justify-content: center;
+        .about-container > * {
+        position: relative;
+        z-index: 2;
+        }
         p {
           font-size: 12px;
         }
@@ -374,15 +411,6 @@ div.card:nth-child(4) {
 
     .consultation {
       background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),url("/src/assests/images/kitchen.jpg");
-      /* unsplash:MP0bgaS_d1c */
-
-    //   position: absolute;
-    //   left: 0px;
-    //   right: 0px;
-    //   top: 0px;
-    //   bottom: 0px;
-
-    //   background: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(.jpg);
 
       background-color: rgb(64, 61, 61);
       height: fit-content;
