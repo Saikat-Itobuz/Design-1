@@ -49,7 +49,9 @@ body main .hero {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  width: 1440px;
+  position: relative;
+  width: 100%;
+  max-width: 1440px;
   height: 646px;
   opacity: 1;
 }
@@ -578,6 +580,98 @@ body main .contact button {
   border-radius: 4px;
   background-color: #2947a9;
   color: white;
+}
+@media (max-width: 900px) {
+  body main .hero {
+    min-height: 320px;
+  }
+  body main .hero .heading {
+    top: 30px;
+    left: 20px;
+  }
+  body main .hero .heading h2, body main .hero .heading h1 {
+    font-size: 2.2rem;
+  }
+  body main .hero .feature-projects {
+    right: 2%;
+    bottom: 2%;
+    max-width: 320px;
+    padding: 18px 12px;
+  }
+  body main .hero .feature-projects h3 {
+    font-size: 1.1rem;
+  }
+  body main .hero .feature-projects p {
+    font-size: 1rem;
+  }
+  body main .hero .feature-projects .hero-buttons button {
+    height: 38px;
+    font-size: 0.9rem;
+  }
+  body main .about {
+    gap: 1rem;
+  }
+  body main .about .hero2 img {
+    width: 150px;
+  }
+  body main .reputation .cards {
+    gap: 1rem;
+  }
+  body main .reputation .cards .card {
+    min-width: 180px;
+    max-width: 260px;
+    padding: 1rem;
+  }
+}
+@media (max-width: 600px) {
+  body main .hero {
+    min-height: 220px;
+  }
+  body main .hero .heading {
+    position: static;
+    margin: 1rem 0 0 1rem;
+  }
+  body main .hero .heading h2, body main .hero .heading h1 {
+    font-size: 1.3rem;
+  }
+  body main .hero .feature-projects {
+    position: static;
+    margin: 1rem auto;
+    width: 95%;
+    max-width: 100%;
+    padding: 10px 5px;
+  }
+  body main .hero .feature-projects h3 {
+    font-size: 1rem;
+  }
+  body main .hero .feature-projects p {
+    font-size: 0.95rem;
+  }
+  body main .hero .feature-projects .hero-buttons button {
+    height: 32px;
+    font-size: 0.85rem;
+  }
+  body main .about {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  body main .about .hero2 img {
+    width: 100%;
+    max-width: 180px;
+    margin-bottom: 1rem;
+  }
+  body main .about .about-container {
+    width: 100%;
+  }
+  body main .reputation .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  body main .reputation .cards .card {
+    width: 90%;
+    min-width: unset;
+    max-width: unset;
+  }
 }
 body footer .footer-container {
   background-color: white;
