@@ -5,8 +5,7 @@
 }
 
 body {
-  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
-    "Lucida Sans", Arial, sans-serif;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
   background-color: white;
   font-optical-sizing: auto;
   font-weight: 400;
@@ -174,7 +173,7 @@ body main section.experience div.left div.card {
   box-shadow: 1px 4px 4px rgba(0, 0, 0, 0.168627451);
   padding: 3%;
   background-color: white;
-  width: 40%;
+  width: 230px;
   position: absolute;
 }
 body main section.experience div.left div.card h4 {
@@ -262,13 +261,80 @@ body main section.experience div.right button {
   border: none;
   outline: none;
 }
+@media (max-width: 1100px) {
+  body main section.experience {
+    width: 100%;
+  }
+  body main section.experience div.left div.card:nth-child(2) {
+    right: 2rem;
+    top: -5rem;
+  }
+  body main section.experience div.left div.card:nth-child(4) {
+    right: 2rem;
+    top: 5rem;
+  }
+}
+@media (max-width: 768px) {
+  body main section.experience {
+    flex-direction: column;
+  }
+  body main section.experience div.left {
+    margin: 12rem 0;
+    transform: translate(60%);
+  }
+  body main section.experience div.right {
+    margin-top: 5rem;
+    width: 80%;
+  }
+}
+@media (max-width: 480px) {
+  body main section.experience {
+    flex-direction: column;
+  }
+  body main section.experience div.left {
+    margin: 12rem 0;
+    transform: translate(80%);
+  }
+  body main section.experience div.right {
+    margin-top: 5rem;
+    width: 80%;
+  }
+}
+@media (max-width: 435px) {
+  body main section.experience {
+    flex-direction: column;
+  }
+  body main section.experience div.left {
+    margin: 12rem 0;
+    transform: translate(90%);
+  }
+  body main section.experience div.right {
+    margin-top: 5rem;
+    width: 80%;
+  }
+}
+@media (max-width: 390px) {
+  body main section.experience {
+    flex-direction: column;
+  }
+  body main section.experience div.left {
+    margin: 12rem 0;
+    transform: translate(95%);
+  }
+  body main section.experience div.left div.card {
+    width: 200px;
+    padding: 3%;
+  }
+  body main section.experience div.left div.card img {
+    width: 50px !important;
+  }
+  body main section.experience div.right {
+    margin-top: 1rem;
+    width: 80%;
+  }
+}
 body main .consultation {
-  background-image: linear-gradient(
-      0deg,
-      rgba(0, 0, 0, 0.7),
-      rgba(0, 0, 0, 0.7)
-    ),
-    url("/src/assests/images/kitchen.jpg");
+  background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("/src/assests/images/kitchen.jpg");
   /* unsplash:MP0bgaS_d1c */
   background-color: rgb(64, 61, 61);
   height: fit-content;
@@ -477,86 +543,28 @@ body footer .footer-container .footer-container-right .top p,
 body footer .footer-container .footer-container-right .bottom p {
   font-size: 12px;
 }
-body
-  footer
-  .footer-container
-  .footer-container-right
-  .top
-  .newsletter-container,
-body
-  footer
-  .footer-container
-  .footer-container-right
-  .bottom
-  .newsletter-container {
+body footer .footer-container .footer-container-right .top .newsletter-container,
+body footer .footer-container .footer-container-right .bottom .newsletter-container {
   display: flex;
   gap: 4px;
 }
-body
-  footer
-  .footer-container
-  .footer-container-right
-  .top
-  .newsletter-container
-  input,
-body
-  footer
-  .footer-container
-  .footer-container-right
-  .top
-  .newsletter-container
-  button,
-body
-  footer
-  .footer-container
-  .footer-container-right
-  .bottom
-  .newsletter-container
-  input,
-body
-  footer
-  .footer-container
-  .footer-container-right
-  .bottom
-  .newsletter-container
-  button {
+body footer .footer-container .footer-container-right .top .newsletter-container input,
+body footer .footer-container .footer-container-right .top .newsletter-container button,
+body footer .footer-container .footer-container-right .bottom .newsletter-container input,
+body footer .footer-container .footer-container-right .bottom .newsletter-container button {
   padding: 10px 18px 10px 18px;
   width: full;
   outline: none;
   border: none;
   border-radius: 4px;
 }
-body
-  footer
-  .footer-container
-  .footer-container-right
-  .top
-  .newsletter-container
-  button,
-body
-  footer
-  .footer-container
-  .footer-container-right
-  .bottom
-  .newsletter-container
-  button {
+body footer .footer-container .footer-container-right .top .newsletter-container button,
+body footer .footer-container .footer-container-right .bottom .newsletter-container button {
   background-color: #f9995d;
   color: white;
 }
-body
-  footer
-  .footer-container
-  .footer-container-right
-  .top
-  .newsletter-container
-  input,
-body
-  footer
-  .footer-container
-  .footer-container-right
-  .bottom
-  .newsletter-container
-  input {
+body footer .footer-container .footer-container-right .top .newsletter-container input,
+body footer .footer-container .footer-container-right .bottom .newsletter-container input {
   border: 1px solid #e0e3eb;
 }
 body footer .footer-container .footer-end {
