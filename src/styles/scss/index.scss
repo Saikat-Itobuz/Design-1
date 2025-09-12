@@ -9,7 +9,7 @@ $w : #eee;
 }
 body {
   font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
-    "Lucida Sans", Arial, sans-serif;
+    "Lucida Sans", Arial, sans-serif, "Work Sans";
   background-color: white;
   
   font-optical-sizing: auto;
@@ -55,20 +55,91 @@ body {
   main {
     .hero {
       background-image: url("../../assests/images/hero-bg.jpg");
-      background-repeat: no-repeat; 
+       
       background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
       // object-fit: cover;
-      height: 200px; 
-      width: 100%;
-      display: flex;
+      width: 1440px;
+      height: 646px;
+      // angle: 0 deg;
+      opacity: 1;
+
+
+      // display: flex;
       .heading {
-        padding-left: 20px;
-        padding-top: 56px;
+        // padding-left: 20px;
+        // padding-top: 56px;
+        width: 556;
+        height: 168;
+        // angle: 0 deg;
+        letter-spacing: 1%;
+        opacity: 1;
+        top: 239px;
+        left: 112px;
+
+        padding: 239px 772px 239px 112px;
         font-family: Work Sans;
-        font-weight: 400;
-        font-size: 15px;
+        font-weight: 600;
+        font-size: 72px;
+        line-height: 100%;
         width: 55%;
+        margin: 0%;
+        
+        
+        
       }
+
+      .feature-projects {
+            position: absolute;
+            right: 5%;
+            bottom: 1%;
+            width: 90%;
+            max-width: 416px;
+            background:  #3559C7;
+            color: #FFFFFF;
+            padding: 30px 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            z-index: 3;
+      }
+      .feature-projects h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        .feature-projects p {
+            font-size: 1.1rem;
+            text-align: center;
+            line-height: 1.4;
+            font-weight: 500;
+        }
+        .hero-buttons {
+            bottom: 50%;
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+        }
+
+        .hero-buttons button {
+            width: 100%;
+            background-color: #292E3D;
+            color: #FFFFFF;
+            height: 45px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.95rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-buttons button:hover {
+            background-color: #3d4354;
+            transform: translateY(-2px);
+        }
     }
     .reputation {
       padding-top: 20px;
@@ -318,7 +389,7 @@ body {
         right: 2rem;
         top: -5rem;
       }
-div.card:nth-child(4) {
+      div.card:nth-child(4) {
         right: 2rem;
       top: 5rem;
       }
@@ -411,7 +482,9 @@ div.card:nth-child(4) {
 
     .consultation {
       background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),url("/src/assests/images/kitchen.jpg");
-
+      background-position: center;
+      background-size: cover;
+      
       background-color: rgb(64, 61, 61);
       height: fit-content;
       padding: 28px 18px 28px 18px;
